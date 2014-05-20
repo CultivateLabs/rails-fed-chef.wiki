@@ -1,1 +1,1 @@
-Welcome to the rails-fed-chef wiki!
+[Restoring a Postgres DB from a backup](https://github.com/federis/rails-fed-chef/wiki/Restoring-a-Postgres-DB-from-a-backup)
