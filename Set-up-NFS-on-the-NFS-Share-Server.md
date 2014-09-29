@@ -1,4 +1,3 @@
-
 ### Create a filesystem:
 
 `sudo mkfs.ext4 /dev/xvdb`
@@ -13,3 +12,4 @@
 
 ### Reboot
 
+`sudo reboot`
